@@ -1,0 +1,329 @@
+/* ==========================================
+   Google Font
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================
+   Body
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#f5f7fb;
+
+    color:#222;
+
+    transition:.3s;
+
+}
+
+/* ==========================================
+   Navbar
+========================================== */
+
+.navbar{
+
+    background:linear-gradient(
+        135deg,
+        #1f2937,
+        #111827
+    ) !important;
+
+}
+
+.navbar-brand{
+
+    font-size:24px;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   Cards
+========================================== */
+
+.card{
+
+    border:none;
+
+    border-radius:18px;
+
+    transition:.3s;
+
+    box-shadow:
+
+        0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+        0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.dashboard-card{
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+.dashboard-card h6{
+
+    color:#777;
+
+    font-size:14px;
+
+}
+
+.dashboard-card h2{
+
+    margin-top:10px;
+
+    font-weight:700;
+
+}
+
+.analysis-card{
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+.analysis-card h6{
+
+    color:#777;
+
+}
+
+.analysis-card h3{
+
+    font-weight:700;
+
+}
+
+/* ==========================================
+   Recommendation
+========================================== */
+
+#recommendation{
+
+    font-size:36px;
+
+    font-weight:700;
+
+    color:#16a34a;
+
+}
+
+#reasons{
+
+    margin-top:15px;
+
+}
+
+#reasons li{
+
+    margin-bottom:8px;
+
+}
+
+/* ==========================================
+   Input
+========================================== */
+
+.form-control{
+
+    height:50px;
+
+    border-radius:12px;
+
+}
+
+.btn{
+
+    height:50px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   Charts
+========================================== */
+
+canvas{
+
+    width:100% !important;
+
+    height:420px !important;
+
+}
+
+/* ==========================================
+   Table
+========================================== */
+
+.table{
+
+    margin-bottom:0;
+
+}
+
+.table th{
+
+    background:#0d6efd;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+.table td{
+
+    text-align:center;
+
+}
+
+/* ==========================================
+   Footer
+========================================== */
+
+footer{
+
+    color:#666;
+
+    padding:30px;
+
+}
+
+/* ==========================================
+   Scrollbar
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#0d6efd;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ececec;
+
+}
+
+/* ==========================================
+   Dark Theme
+========================================== */
+
+body.dark{
+
+    background:#111827;
+
+    color:white;
+
+}
+
+body.dark .card{
+
+    background:#1f2937;
+
+    color:white;
+
+}
+
+body.dark .navbar{
+
+    background:#000 !important;
+
+}
+
+body.dark .table{
+
+    color:white;
+
+}
+
+body.dark .form-control{
+
+    background:#374151;
+
+    color:white;
+
+    border:none;
+
+}
+
+body.dark .form-control::placeholder{
+
+    color:#d1d5db;
+
+}
+
+body.dark footer{
+
+    color:#d1d5db;
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:768px){
+
+.dashboard-card{
+
+    margin-bottom:20px;
+
+}
+
+.analysis-card{
+
+    margin-bottom:20px;
+
+}
+
+canvas{
+
+    height:300px !important;
+
+}
+
+.navbar-brand{
+
+    font-size:18px;
+
+}
+
+}
